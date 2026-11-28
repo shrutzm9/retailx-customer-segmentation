@@ -1,3 +1,4 @@
-My detailed report for this project is in the following file in this repository:
+# Files in this repository
 
-RetailX Customer Segmentation & Prediction.md
+My detailed report for this project: RetailX Customer Segmentation & Prediction.md
+The code, along with the data visualisation and analysis: retailx_python_script.ipynb.
