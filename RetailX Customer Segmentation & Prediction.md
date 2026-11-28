@@ -1,7 +1,5 @@
 # retailx-customer-segmentation
-Customer segmentation for a retail chain using K-Means and a decision tree to classify new customer into the customer segments.
-
-I built this model for the final assessment in one of my modules in my degree course in July 2025. It uses data from RetailX, a fictional national retail chain, to find groups of similar customers and then guess which group a new customer belongs to.
+I built this model for the final assessment in one of my modules in my degree course in July 2025. It uses data from RetailX, a fictional national retail chain, to segment clusters of similar customers and then predict which segment a new customer belongs to. 
 
 ## Introduction
 RetailX is a growing national retail chain with an ever-growing customer profile. Although they have gathered large amounts of demographic and behavioural data, they have been unable to clarify the types of customers. Through this project, data driven approach will be applied to uncover natural customer segments, profile their behaviours, and predict future customer groups.
